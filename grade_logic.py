@@ -103,7 +103,7 @@ class GradeLogic(QMainWindow, Ui_MainWindow):
         try:
             attemps = int(self.attemps.text().strip())
         except ValueError:
-            self.text_and_error.setPlainText("please put a number 1 2 3 or 4.")
+            self.text_and_error.setPlainText("please put a number 1 2 3 or 4. and a name")
             return
         try:
 
